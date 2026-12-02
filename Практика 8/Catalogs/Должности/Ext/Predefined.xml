@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<PredefinedData xmlns="http://v8.1c.ru/8.3/xcf/predef" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CatalogPredefinedItems" version="2.20">
+	<Item id="13f8e556-d3b3-4c61-bbe5-3e5cb13ceae4">
+		<Name>Бухгалтер</Name>
+		<Code>000000001</Code>
+		<Description>Бухгалтер</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="331841ab-e00f-42d7-8461-764b4d965cdc">
+		<Name>ГлавныйБухгалтер</Name>
+		<Code>000000005</Code>
+		<Description>Главный бухгалтер</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="3de58bc8-106f-452e-98dc-7566070c04cc">
+		<Name>ЗаместительНачальникаОтдела</Name>
+		<Code>000000007</Code>
+		<Description>Заместитель начальника от</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="2e6845cc-6907-427a-875b-7f0915580518">
+		<Name>Кассир</Name>
+		<Code>000000002</Code>
+		<Description>Кассир</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="483ac430-4b4a-4079-ab31-8aaf8108e3c2">
+		<Name>Кладовщик</Name>
+		<Code>000000004</Code>
+		<Description>Кладовщик</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="53e75293-6e17-45f3-9f3d-82f3a6922325">
+		<Name>Менеджер</Name>
+		<Code>000000003</Code>
+		<Description>Менеджер</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="1ce5fa15-9c85-40d0-ad0c-b3923373f9de">
+		<Name>НачальникОтдела</Name>
+		<Code>000000006</Code>
+		<Description>Начальник отдела</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+</PredefinedData>
